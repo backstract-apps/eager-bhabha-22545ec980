@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: eager-bhabha-22545ec980-srv
+spec:
+  selector:
+    app: eager-bhabha-22545ec980
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
